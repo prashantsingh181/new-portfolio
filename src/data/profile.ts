@@ -13,6 +13,8 @@ export const person = {
   github: "https://github.com/prashantsingh181",
   linkedin: "https://www.linkedin.com/in/prashantsingh181/",
   resume: "/resume.pdf",
+  /** WhatsApp number in international format, digits only (for wa.me links). */
+  whatsapp: "919990608554",
   tagline:
     "I build high-traffic, SEO-critical web products with React, Next.js and TypeScript — with a focus on web performance, technical SEO and reusable frontend architecture.",
   description:
@@ -121,3 +123,8 @@ export const skillGroups: { label: string; items: string[] }[] = [
   },
   { label: "Testing & tooling", items: ["Jest", "Vitest", "React Testing Library", "Vite", "Git"] },
 ];
+
+/** wa.me link that opens a chat with a friendly pre-filled first message. */
+export const whatsappUrl = `https://wa.me/${person.whatsapp}?text=${encodeURIComponent(
+  "Hi Prashant, I came across your portfolio and would like to connect.",
+)}`;

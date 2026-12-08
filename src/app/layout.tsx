@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import RevealObserver from "@/components/ui/RevealObserver";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import { person, SITE_URL } from "@/data/profile";
 import "./globals.css";
 
@@ -77,7 +78,7 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col pb-24">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -85,6 +86,7 @@ export default function RootLayout({
           }}
         />
         {children}
+        <WhatsAppButton />
         <RevealObserver />
         {process.env.NODE_ENV === "production" && (
           <Script id="ms-clarity" strategy="afterInteractive">
