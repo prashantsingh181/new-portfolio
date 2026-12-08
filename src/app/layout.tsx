@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 const title = `${person.name} — ${person.title}`;
 
 /** Microsoft Clarity project (same one the previous portfolio used). */
-const CLARITY_ID = "ttr0v37ur9";
+const CLARITY_ID = "zptefnouh4";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
