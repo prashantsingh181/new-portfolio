@@ -356,9 +356,20 @@ export type SideProject = {
   tags: string[];
   href: string;
   year: string;
+  /** screenshot shown at the top of the card */
+  image?: Img;
 };
 
 export const sideProjects: SideProject[] = [
+  {
+    title: "Build Board",
+    description:
+      "A community platform where developers share what they’re building, with GitHub sign-in, a Markdown editor for posts and a page to manage your own builds.",
+    tags: ["Next.js", "MongoDB", "NextAuth.js", "Tailwind CSS"],
+    href: "https://build-board-seven.vercel.app/",
+    year: "2026",
+    image: img("build-board-01.webp", 1600, 911, "Build Board home page with the article search and latest builds"),
+  },
   {
     title: "Busly",
     description:
@@ -366,6 +377,34 @@ export const sideProjects: SideProject[] = [
     tags: ["React", "Vite", "TypeScript", "React Router"],
     href: "https://busly.netlify.app/",
     year: "2025",
+    image: img("busly-01.webp", 1440, 819, "Busly bus search and booking screen"),
+  },
+  {
+    title: "Forkify",
+    description:
+      "A recipe app to search, view, bookmark and add your own recipes, built in plain TypeScript with an MVC architecture and no framework.",
+    tags: ["TypeScript", "Vite", "SCSS", "MVC"],
+    href: "https://forkify181.netlify.app/",
+    year: "2025",
+    image: img("forkify-01.webp", 1367, 771, "Forkify recipe page showing ingredients, servings and a bookmarked recipe"),
+  },
+  {
+    title: "Mapty",
+    description:
+      "Log running, cycling, weightlifting and yoga workouts by clicking on an interactive map. Workouts persist across sessions in localStorage.",
+    tags: ["JavaScript", "Leaflet", "HTML", "CSS"],
+    href: "https://prashantsingh181.github.io/mapty/",
+    year: "2025",
+    image: img("mapty-01.webp", 1372, 771, "Mapty workout list beside a map with running, yoga and cycling markers"),
+  },
+  {
+    title: "SmartCart",
+    description:
+      "An e-commerce storefront with product categories, plus a cart, wishlist and theme that persist through custom Redux middleware.",
+    tags: ["React", "Redux Toolkit", "Vite", "Tailwind CSS"],
+    href: "https://smartcartshop.netlify.app/",
+    year: "2024",
+    image: img("smartcart-01.webp", 1440, 810, "SmartCart home page with the hero banner and shop navigation"),
   },
 ];
 

@@ -41,6 +41,7 @@ export default function Projects() {
     tags: p.tags,
     href: p.href,
     external: true,
+    image: p.image,
   }));
 
   return (

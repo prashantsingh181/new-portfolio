@@ -1,6 +1,6 @@
 import CopyEmail from "@/components/CopyEmail";
 import Reveal from "@/components/ui/Reveal";
-import { ChatIcon } from "@/components/WhatsAppButton";
+import { WhatsAppIcon } from "@/components/WhatsAppButton";
 import { whatsappUrl } from "@/data/profile";
 
 const EMAIL = "prashant.singh181@gmail.com";
@@ -39,7 +39,7 @@ export default function Contact() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-[#25D366]/50 bg-[#25D366]/10 px-6 py-3 text-sm font-medium text-fg transition-colors hover:bg-[#25D366]/20"
                 >
-                  <ChatIcon className="h-4 w-4 text-[#25D366]" />
+                  <WhatsAppIcon className="h-5 w-5 text-[#25D366]" />
                   Message on WhatsApp
                   <span className="sr-only"> (opens in a new tab)</span>
                 </a>

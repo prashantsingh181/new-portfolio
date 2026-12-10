@@ -23,11 +23,15 @@ export const person = {
 
 export type Stat = { value: string; label: string };
 
+/**
+ * Headline numbers under the hero. Kept broad so any visitor gets them at a
+ * glance; specific results (9x, −40% LCP, 99 Lighthouse) live in the case studies.
+ */
 export const impact: Stat[] = [
-  { value: "9x", label: "Google Jobs registrations at Shine.com" },
-  { value: "~3M", label: "sessions/month on the pages I work on" },
-  { value: "−40%", label: "LCP after a micro-frontend migration" },
-  { value: "99", label: "Lighthouse performance on a platform I built" },
+  { value: "4.5+", label: "Years building for the web" },
+  { value: "10+", label: "Products and projects shipped" },
+  { value: "~3M", label: "Monthly visits I build for" },
+  { value: "4", label: "Companies, from startups to enterprise" },
 ];
 
 export type Experience = {

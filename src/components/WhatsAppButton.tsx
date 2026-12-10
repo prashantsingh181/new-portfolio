@@ -1,42 +1,42 @@
 import { whatsappUrl } from "@/data/profile";
 
-/** Generic chat-bubble icon (not the WhatsApp logo). */
-export function ChatIcon({ className = "" }: { className?: string }) {
+/** WhatsApp icon (SVG supplied by Prashant). Colour follows `currentColor`. */
+export function WhatsAppIcon({ className = "" }: { className?: string }) {
   return (
     <svg
-      viewBox="0 0 24 24"
+      viewBox="-1.66 0 740.824 740.824"
       aria-hidden="true"
       className={className}
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.8"
-      strokeLinecap="round"
-      strokeLinejoin="round"
+      fill="currentColor"
     >
-      <path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.5Z" />
-      <path d="M9 10h.01M12 10h.01M15 10h.01" strokeWidth="2.4" />
+      <path
+        fillRule="evenodd"
+        clipRule="evenodd"
+        d="M630.056 107.658C560.727 38.271 468.525.039 370.294 0 167.891 0 3.16 164.668 3.079 367.072c-.027 64.699 16.883 127.855 49.016 183.523L0 740.824l194.666-51.047c53.634 29.244 114.022 44.656 175.481 44.682h.151c202.382 0 367.128-164.689 367.21-367.094.039-98.088-38.121-190.32-107.452-259.707m-259.758 564.8h-.125c-54.766-.021-108.483-14.729-155.343-42.529l-11.146-6.613-115.516 30.293 30.834-112.592-7.258-11.543c-30.552-48.58-46.689-104.729-46.665-162.379C65.146 198.865 202.065 62 370.419 62c81.521.031 158.154 31.81 215.779 89.482s89.342 134.332 89.311 215.859c-.07 168.242-136.987 305.117-305.211 305.117m167.415-228.514c-9.176-4.591-54.286-26.782-62.697-29.843-8.41-3.061-14.526-4.591-20.644 4.592-6.116 9.182-23.7 29.843-29.054 35.964-5.351 6.122-10.703 6.888-19.879 2.296-9.175-4.591-38.739-14.276-73.786-45.526-27.275-24.32-45.691-54.36-51.043-63.542-5.352-9.183-.569-14.148 4.024-18.72 4.127-4.11 9.175-10.713 13.763-16.07 4.587-5.356 6.116-9.182 9.174-15.303 3.059-6.122 1.53-11.479-.764-16.07-2.294-4.591-20.643-49.739-28.29-68.104-7.447-17.886-15.012-15.466-20.644-15.746-5.346-.266-11.469-.323-17.585-.323-6.117 0-16.057 2.296-24.468 11.478-8.41 9.183-32.112 31.374-32.112 76.521s32.877 88.763 37.465 94.885c4.587 6.122 64.699 98.771 156.741 138.502 21.891 9.45 38.982 15.093 52.307 19.323 21.981 6.979 41.983 5.994 57.793 3.633 17.628-2.633 54.285-22.19 61.932-43.616 7.646-21.426 7.646-39.791 5.352-43.617-2.293-3.826-8.41-6.122-17.585-10.714"
+      />
     </svg>
   );
 }
 
 /**
  * Floating "Chat on WhatsApp" button, shown on every page.
+ * Solid WhatsApp green with dark text/icon (white on this green fails contrast).
  * A plain link (no client JS); the label collapses to an icon on small screens.
  */
 export default function WhatsAppButton() {
   return (
     <aside aria-label="WhatsApp">
-    <a
-      href={whatsappUrl}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="group fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full border border-[#25D366]/40 bg-bg/80 p-3.5 text-sm font-medium text-fg shadow-lg shadow-black/40 backdrop-blur-md transition-colors hover:border-[#25D366] hover:bg-[#25D366]/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366] sm:bottom-6 sm:right-6 sm:px-5 sm:py-3 print:hidden"
-    >
-      <ChatIcon className="h-5 w-5 text-[#25D366]" />
-      {/* visible from sm up; screen-reader-only on phones (icon-only button) */}
-      <span className="sr-only sm:not-sr-only">Chat on WhatsApp</span>
-      <span className="sr-only"> (opens in a new tab)</span>
-    </a>
+      <a
+        href={whatsappUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="group fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-[#25D366] p-3.5 text-sm font-semibold text-[#052e14] shadow-lg shadow-[#25D366]/25 ring-1 ring-black/10 transition-[transform,background-color,box-shadow] hover:-translate-y-0.5 hover:bg-[#3ee07a] hover:shadow-[#25D366]/40 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent motion-reduce:transition-none motion-reduce:hover:translate-y-0 sm:bottom-6 sm:right-6 sm:py-3 sm:pl-4 sm:pr-5 print:hidden"
+      >
+        <WhatsAppIcon className="h-6 w-6 sm:h-5 sm:w-5" />
+        {/* visible from sm up; screen-reader-only on phones (icon-only button) */}
+        <span className="sr-only sm:not-sr-only">Chat on WhatsApp</span>
+        <span className="sr-only"> (opens in a new tab)</span>
+      </a>
     </aside>
   );
 }
